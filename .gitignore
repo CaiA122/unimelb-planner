@@ -1,0 +1,15 @@
+# Virtual environment (each machine builds its own)
+.venv/
+
+# Python's compiled bytecode cache
+__pycache__/
+*.pyc
+
+# Secrets: API keys go in .env and must never be committed
+.env
+
+# macOS folder metadata
+.DS_Store
+
+# Personal setup notes, not part of the app
+SETUP_MAC.md
