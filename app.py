@@ -9,6 +9,6 @@ def home():
 
 @app.route("/about")
 def about():
-    return "A subject planner tool for UniMelb students"
+    return render_template("about.html")
 
 
