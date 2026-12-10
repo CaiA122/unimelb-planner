@@ -1,0 +1,23 @@
+body {
+    font-family: sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: whitesmoke;
+    color: #333;
+    line-height: 1.6;
+    padding: 1rem;
+}
+nav a {
+    margin-right: 1rem;
+    text-decoration: none;
+}
+h1 {
+    color: navy;
+}
+footer {
+    font-size: smaller;
+    color: grey;
+    border-top: 1px solid;
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+}
