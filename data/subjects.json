@@ -29,4 +29,87 @@
     "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp20003",
     "checked": "2027"
   }
+,
+ "MAST10006": {
+    "name": "Calculus 2",
+    "level": 1,
+    "points": 12.5,
+    "semesters": ["S1", "S2", "Summer"],
+    "prereqs": {"all": ["MAST10005"]},
+    "handbook": "https://handbook.unimelb.edu.au/subjects/mast10006",
+    "checked": "2027"
+ }
+,
+ "MAST10007": {
+    "name": "Linear Algebra",
+    "level": 1,
+    "points": 12.5,
+    "semesters": ["S1", "S2", "Summer"],
+    "prereqs": {"all": ["MAST10005"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/mast10007",
+    "checked": "2027"
+ }
+,
+
+ "INFO20003": {
+    "name": "Database Systems",
+    "level": 2,
+    "points": 12.5,
+    "semesters": ["S1", "S2"],
+    "prereqs": {"any": ["COMP10001", "COMP20005", "COMP10002", "COMP10003"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/info20003",
+    "checked": "2027"
+ }
+,
+
+ "SWEN20003": {
+    "name": "Object-Oriented Software Development",
+    "level": 2,
+    "points": 12.5,
+    "semesters": ["S1", "S2"],
+    "prereqs": {"any": ["COMP20005", "COMP10002"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/swen20003",
+    "checked": "2027"
+ }
+,
+
+ "COMP20008": {
+    "name": "Elements of Data Processing",
+    "level": 2,
+    "points": 12.5,
+    "semesters": ["S1", "S2"],
+    "prereqs": {"any": ["COMP10001", "COMP90059", "COMP10002", "COMP10003"]},
+    "handbook": "https://handbook.unimelb.edu.au/subjects/comp20008",
+    "checked": "2027"
+ }
+,
+ "COMP30027": {
+    "name": "Machine Learning",
+    "level": 3,
+    "points": 12.5,
+    "semesters": ["S1"],
+    "prereqs": {"all": ["COMP10002", "COMP20008"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp30027",
+    "checked": "2027"
+ }
+,
+ "COMP30026": {
+    "name": "Models of Computation",
+    "level": 3,
+    "points": 12.5,
+    "semesters": ["S2"],
+    "prereqs": {"any": ["COMP20003", "COMP20007", "COMP90038"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp30026",
+    "checked": "2027"
+ }
+,
+ "MAST10005": {
+    "name": "Calculus 1",
+    "level": 1,
+    "points": 12.5,
+    "semesters": ["S1", "S2"],
+    "prereqs": {"any": ["Mathematical Methods", "MAST10012"]},
+    "handbook": "https://handbook.unimelb.edu.au/subjects/mast10005",
+    "checked": "2027"
+ }
 }
