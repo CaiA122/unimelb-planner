@@ -108,8 +108,8 @@
     "level": 1,
     "points": 12.5,
     "semesters": ["S1", "S2"],
-    "prereqs": {"any": ["Mathematical Methods", "MAST10012"]},
-    "handbook": "https://handbook.unimelb.edu.au/subjects/mast10005",
+    "prereqs": {"all": []},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/mast10005/",
     "checked": "2027"
  }
 }
