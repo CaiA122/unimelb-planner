@@ -1,0 +1,32 @@
+{
+  "COMP10001": {
+    "name": "Foundations of Computing",
+    "level": 1,
+    "points": 12.5,
+    "semesters": ["S1", "S2", "Summer"],
+    "prereqs": {"all": []},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp10001",
+    "checked": "2027"
+  }
+,
+  "COMP10002": {
+    "name": "Foundations of Algorithms",
+    "level": 1,
+    "points": 12.5,
+    "semesters": ["S1", "S2"],
+    "prereqs": {"all": ["COMP10001"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp10002",
+    "checked": "2027"
+  }
+,
+
+  "COMP20003": {
+    "name": "Algorithms and Data Structures",
+    "level": 2,
+    "points": 12.5,
+    "semesters": ["S2"],
+    "prereqs": {"any": ["COMP10002", "COMP20005"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp20003",
+    "checked": "2027"
+  }
+}
