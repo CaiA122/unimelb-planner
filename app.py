@@ -1,6 +1,7 @@
 import json
 from flask import Flask, render_template, abort
 app = Flask(__name__)
+
 with open("data/subjects.json") as f:
     SUBJECTS = json.load(f)
 
@@ -20,5 +21,5 @@ def subject(code):
     code = code.upper()
     if code not in SUBJECTS:
         abort(404)
-    return SUBJECTS[code]["name"]
+    return render_template("subject.html", code=code, subject = SUBJECTS[code])
            

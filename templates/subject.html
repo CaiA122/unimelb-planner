@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>
+        {{code}} {{subject.name}}
+    </h1>
+    <p>
+        Level {{subject.level}}: {{subject.points}} points
+    </p>
+    <ul>
+        {% for subjectsem in subject.semesters %}
+            <li>{{ subjectsem }}</li>
+        {% endfor %}
+    </ul>
+    <ul>
+        {% if {"all": []} == subject.prereqs %}
+            <li>none</li>
+        {% elif "any" in subject.prereqs %}
+            <li>One of {{ subject.prereqs }}</li>
+        {% elif "all" in subject.prereqs %}
+            <li>All of {{ subject.prereqs }}</li>
+        {% else %}
+            <li>Not specified</li>
+        {% endif %}
+    </ul>
+
+{% endblock %}
