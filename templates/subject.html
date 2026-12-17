@@ -6,21 +6,32 @@
     <p>
         Level {{subject.level}}: {{subject.points}} points
     </p>
+    <h2>Offered In</h2>
     <ul>
         {% for subjectsem in subject.semesters %}
             <li>{{ subjectsem }}</li>
         {% endfor %}
     </ul>
-    <ul>
-        {% if {"all": []} == subject.prereqs %}
-            <li>none</li>
-        {% elif "any" in subject.prereqs %}
-            <li>One of {{ subject.prereqs }}</li>
-        {% elif "all" in subject.prereqs %}
-            <li>All of {{ subject.prereqs }}</li>
-        {% else %}
-            <li>Not specified</li>
-        {% endif %}
-    </ul>
+    <h2>Prerequisites</h2>
+    {% if {"all": []} == subject.prereqs %}
+        <p>No prerequisites</p>
+     {% elif "any" in subject.prereqs %}
+         <p>One of:</p>
+         <ul>
+            {% for prereq in subject.prereqs.any %}
+                <li>{{ prereq }}</li>
+            {% endfor %}
+         </ul>
+    {% elif "all" in subject.prereqs %}
+        <p>All of:</p>
+        <ul>
+            {% for prereqq in subject.prereqs.all %}
+                <li>{{ prereqq }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Not specified</p>
+    {% endif %}
+
 
 {% endblock %}
