@@ -19,14 +19,22 @@
          <p>One of:</p>
          <ul>
             {% for prereq in subject.prereqs.any %}
-                <li>{{ prereq }}</li>
+            {% if prereq in subjects %}
+                <li><a href="/subject/{{ prereq }}">{{ prereq }}</a></li>
+            {% else %}
+                <li><a href="https://handbook.unimelb.edu.au/2027/subjects/{{ prereq|lower }}">{{ prereq }}</a></li>
+            {% endif %}
             {% endfor %}
          </ul>
     {% elif "all" in subject.prereqs %}
         <p>All of:</p>
         <ul>
             {% for prereqq in subject.prereqs.all %}
-                <li>{{ prereqq }}</li>
+            {% if prereqq in subjects %}
+                <li><a href="/subject/{{ prereqq }}">{{ prereqq }}</a></li>
+            {% else %}
+                <li><a href="https://handbook.unimelb.edu.au/2027/subjects/{{ prereqq|lower }}">{{ prereqq }}</a></li>
+            {% endif %}
             {% endfor %}
         </ul>
     {% else %}
