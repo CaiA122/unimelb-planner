@@ -5,6 +5,16 @@ app = Flask(__name__)
 with open("data/subjects.json") as f:
     SUBJECTS = json.load(f)
 
+def unlocks(code):
+    results = []
+    for other_code, subject in SUBJECTS.items():
+        prereqs = subject["prereqs"]
+        all_of = prereqs.get("all", [])
+        any_of = prereqs.get("any", [])
+        if code in all_of or code in any_of:
+            results.append(other_code)
+    return results
+
 
 @app.route("/")
 def home():
