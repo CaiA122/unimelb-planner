@@ -31,5 +31,5 @@ def subject(code):
     code = code.upper()
     if code not in SUBJECTS:
         abort(404)
-    return render_template("subject.html", code=code, subject=SUBJECTS[code], subjects=SUBJECTS)
+    return render_template("subject.html", code=code, subject=SUBJECTS[code], subjects=SUBJECTS, unlocks=unlocks(code))
            

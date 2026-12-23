@@ -40,6 +40,18 @@
     {% else %}
         <p>Not specified</p>
     {% endif %}
+    <h2>Is a prerequisite for</h2>
+    {% if unlocks %}
+    <ul>
+        {% for cod in unlocks %}
+           <li><a href="/subject/{{ cod }}">{{ cod }}</a></li>
+           {% endfor %}
+        </ul>
+        {% else %}
+           <p> Not a pre-requisite for any other currently listed subject</p>
+        {% endif %}
+        
+    
 
 
 {% endblock %}
