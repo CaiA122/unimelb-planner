@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Search Results</h1>
+{% if result %}
+<ul> 
+    {% for code in result %}
+    <li><a href="/subject/{{ code }}">{{ code }} {{ subject[code].name }}</a></li>
+    {% endfor %}
+    </ul>
+{% else %}
+   <p>No Subjects found for {{ q }}</p>
+{% endif %}
+{% endblock %}

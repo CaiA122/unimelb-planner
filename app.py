@@ -15,6 +15,16 @@ def unlocks(code):
             results.append(other_code)
     return results
 
+def find_by_name(q):
+    total = []
+    q = q.strip().lower()
+    for code, subject in SUBJECTS.items():
+        name = subject["name"]
+        name = name.lower()
+        if q in name:
+            total.append(code)
+    return total
+
 
 @app.route("/")
 def home():
@@ -40,5 +50,6 @@ def search():
     if q in SUBJECTS:
         return redirect(f"/subject/{q}")
     else:
-        return "No subjects found"
+        result = find_by_name(q)
+        return render_template("results.html", result=result, q=q, subject=SUBJECTS)
 
