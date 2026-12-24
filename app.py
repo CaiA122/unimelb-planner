@@ -1,5 +1,5 @@
 import json
-from flask import Flask, render_template, abort
+from flask import Flask, render_template, abort, request, redirect
 app = Flask(__name__)
 
 with open("data/subjects.json") as f:
@@ -32,4 +32,13 @@ def subject(code):
     if code not in SUBJECTS:
         abort(404)
     return render_template("subject.html", code=code, subject=SUBJECTS[code], subjects=SUBJECTS, unlocks=unlocks(code))
-           
+
+@app.route("/search")
+def search():
+    q = request.args.get("q", "")
+    q = q.strip().upper()
+    if q in SUBJECTS:
+        return redirect(f"/subject/{q}")
+    else:
+        return "No subjects found"
+
