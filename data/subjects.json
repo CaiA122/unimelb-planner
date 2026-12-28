@@ -14,7 +14,7 @@
     "level": 1,
     "points": 12.5,
     "semesters": ["S1", "S2"],
-    "prereqs": {"all": ["COMP10001"]},
+    "prereqs": {"any": ["COMP10001", "COMP10003"]},
     "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp10002",
     "checked": "2027"
   }
@@ -112,4 +112,24 @@
     "handbook": "https://handbook.unimelb.edu.au/2027/subjects/mast10005/",
     "checked": "2027"
  }
+,
+ "COMP30023": {
+    "name": "Computer Systems",
+    "level": 3,
+    "points": 12.5,
+    "semesters": ["S1"],
+    "prereqs": {"any": ["COMP20003", "COMP20007", "COMP90038"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp30023",
+    "checked": "2027"
+ }
+,
+"COMP30024": {
+    "name": "Artificial Intelligence",
+    "level": 3,
+    "points": 12.5,
+    "semesters": ["S1"],
+    "prereqs": {"any": ["COMP20003", "COMP20007"]},
+    "handbook": "https://handbook.unimelb.edu.au/2027/subjects/comp30024",
+    "checked": "2027"
+}
 }
