@@ -13,7 +13,7 @@ def test_several_name_matches():
     assert set(find_by_name("Calculus")) == {"MAST10005", "MAST10006"}
 
 def test_no_name_matches():
-    assert find_by_name("Computer")== "zzzz"
+    assert find_by_name("zzzzz")== []
 
 def test_odd_capitals():
     assert set(find_by_name("alGoriThms")) == {"COMP10002", "COMP20003"}
