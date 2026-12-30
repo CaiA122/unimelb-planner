@@ -5,13 +5,23 @@ app = Flask(__name__)
 with open("data/subjects.json") as f:
     SUBJECTS = json.load(f)
 
+def codes_in(prereqs):
+    result = []
+    all_of = prereqs.get("all", [])
+    any_of = prereqs.get("any", [])
+    for item in all_of + any_of:
+        if isinstance(item, str):
+            result.append(item)
+        else:
+            result.extend(codes_in(item))
+    return result
+
+
 def unlocks(code):
     results = []
     for other_code, subject in SUBJECTS.items():
         prereqs = subject["prereqs"]
-        all_of = prereqs.get("all", [])
-        any_of = prereqs.get("any", [])
-        if code in all_of or code in any_of:
+        if code in codes_in(prereqs):
             results.append(other_code)
     return results
 
