@@ -1,5 +1,13 @@
 {% extends "base.html" %}
 {% block content %}
+{% macro show_item(item) %}
+            {% if item in subjects %}
+                <li><a href="/subject/{{ item }}">{{ item }}</a></li>
+            {% else %}
+                <li><a href="https://handbook.unimelb.edu.au/2027/subjects/{{ item|lower }}">{{ item }}</a></li>
+            {% endif %}
+        {% endmacro %}
+
     <h1>
         {{code}} {{subject.name}}
     </h1>
@@ -19,22 +27,14 @@
          <p>One of:</p>
          <ul>
             {% for prereq in subject.prereqs.any %}
-            {% if prereq in subjects %}
-                <li><a href="/subject/{{ prereq }}">{{ prereq }}</a></li>
-            {% else %}
-                <li><a href="https://handbook.unimelb.edu.au/2027/subjects/{{ prereq|lower }}">{{ prereq }}</a></li>
-            {% endif %}
+               {{ show_item(prereq)  }}
             {% endfor %}
          </ul>
     {% elif "all" in subject.prereqs %}
         <p>All of:</p>
         <ul>
             {% for prereqq in subject.prereqs.all %}
-            {% if prereqq in subjects %}
-                <li><a href="/subject/{{ prereqq }}">{{ prereqq }}</a></li>
-            {% else %}
-                <li><a href="https://handbook.unimelb.edu.au/2027/subjects/{{ prereqq|lower }}">{{ prereqq }}</a></li>
-            {% endif %}
+               {{ show_item(prereqq)  }}
             {% endfor %}
         </ul>
     {% else %}
